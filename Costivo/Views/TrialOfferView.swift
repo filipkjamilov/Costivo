@@ -68,7 +68,7 @@ struct TrialOfferView: View {
                         .multilineTextAlignment(.center)
 
                     HStack(spacing: 4) {
-                        Link(L(.termsOfUse), destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stddla/")!)
+                        Link(L(.termsOfUse), destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
                         Text("·").foregroundStyle(.tertiary)
                         Link(L(.privacyPolicy), destination: URL(string: "https://filipkjamilov.com/CostivoWeb/privacy-policy.html")!)
                     }
