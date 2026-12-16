@@ -115,6 +115,7 @@ final class SubscriptionManager {
         if let entitlement = info.entitlements[Self.entitlementID], entitlement.isActive {
             let expiresAt = entitlement.expirationDate ?? .distantFuture
             let willRenew = entitlement.willRenew
+            if trialStartDate == nil { trialStartDate = Date() }
             status = .subscribed(expiresAt: expiresAt, willRenew: willRenew)
             #if DEBUG || QA_BUILD
             debugOverride = nil

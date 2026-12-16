@@ -68,7 +68,7 @@ struct ContentView: View {
                 }
             }
 
-            // Existing users get a fresh 14-day trial from the update date
+            // Existing users get a fresh 30-day trial from the update date
             if hasSeenWalkthrough {
                 subscriptionManager.startTrial()
             }

@@ -1322,13 +1322,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start your 14-day free trial, then $29.99/year"
+            "value" : "Start your 30-day free trial, then $29.99/year"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Започни 14-дневен бесплатен период, потоа $29.99/годишно"
+            "value" : "Започни 30-дневен бесплатен период, потоа $29.99/годишно"
           }
         }
       }
@@ -1882,6 +1882,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Закажано"
+          }
+        }
+      }
+    },
+    "restorePurchases" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Purchases"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Врати купувања"
           }
         }
       }
