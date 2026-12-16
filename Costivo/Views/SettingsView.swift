@@ -141,6 +141,12 @@ struct SettingsView: View {
                                 .foregroundStyle(Color.yellowBase)
                         }
                     }
+
+                    Button {
+                        Task { _ = await subscriptionManager.restorePurchases() }
+                    } label: {
+                        Text(L(.restorePurchases))
+                    }
                     Link(L(.termsOfUse), destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
                         .font(.subheadline)
 

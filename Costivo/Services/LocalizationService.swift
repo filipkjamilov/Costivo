@@ -168,6 +168,7 @@ enum LocalizationKey: String, CaseIterable {
     case manageSubscription
     case subscribe
     case startFreeTrial
+    case restorePurchases
 
     // MARK: - Trial Offer
     case trialOfferTitle

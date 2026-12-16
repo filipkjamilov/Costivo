@@ -42,6 +42,17 @@ struct PaywallView: View {
                 .padding(.trailing, 20)
             }
         }
+        .overlay(alignment: .bottom) {
+            Button(L(.restorePurchases)) {
+                Task {
+                    let restored = await subscriptionManager.restorePurchases()
+                    if restored && isDismissible { dismiss() }
+                }
+            }
+            .font(.footnote)
+            .foregroundStyle(.secondary)
+            .padding(.bottom, 8)
+        }
         #endif
     }
 }
